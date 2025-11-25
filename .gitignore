@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Distribution / Packaging
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Distribution / Packaging
+dist/
+build/
+*.spec
+
+# Project specific
+downloads/
+cleanup_config.json
+*.log
+# IDEs
+.vscode/
+.idea/
